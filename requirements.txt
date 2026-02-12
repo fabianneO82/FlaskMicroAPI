@@ -1,0 +1,8 @@
+#Task
+#You will develop a minimal Flask web API with at least two working endpoints
+
+#/hello — returns a welcome message in JSON format.
+#/data — returns sample structured data (dictionary or list).
+#They must test the endpoints using Postman or a Python requests script to demonstrate both GET and POST functionality.
+#You must use AGILE programming processes and techniques for software management.
+
